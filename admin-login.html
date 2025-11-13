@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muzzi Tickets | Admin Login</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      background: radial-gradient(circle at center, #0a0a16, #000);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+      font-family: 'Poppins', sans-serif;
+    }
+    .admin-login-box {
+      background: #141727;
+      padding: 50px 60px;
+      border-radius: 15px;
+      box-shadow: 0 0 25px rgba(255, 77, 77, 0.3);
+      text-align: center;
+      width: 420px;
+    }
+    .admin-login-box h2 {
+      color: #ff4d4d;
+      margin-bottom: 20px;
+    }
+    input {
+      width: 100%;
+      padding: 12px;
+      border-radius: 8px;
+      border: none;
+      outline: none;
+      background: #1b1f33;
+      color: #fff;
+      margin-bottom: 15px;
+    }
+    .login-btn {
+      background: #ff4d4d;
+      border: none;
+      color: #fff;
+      width: 100%;
+      padding: 14px;
+      border-radius: 30px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .login-btn:hover {
+      background: #e63e3e;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="admin-login-box">
+    <h2><i class="fa-solid fa-user-tie"></i> Admin Login</h2>
+    <form action="backend/admin-login.php" method="POST">
+      <input type="email" name="email" placeholder="Admin Email" required>
+      <input type="password" name="password" placeholder="Password" required>
+      <button type="submit" class="login-btn">Access Admin Panel</button>
+    </form>
+  </div>
+
+</body>
+</html>
